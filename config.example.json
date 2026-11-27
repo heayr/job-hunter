@@ -12,8 +12,12 @@
     "redirect_uri": "https://httpbin.org/get",
     "resume_title": "Python Developer"
   },
+  "mcp": {
+    "url": "http://127.0.0.1:9200/mcp",
+    "timeout_seconds": 20
+  },
   "search": {
-    "query": "Python OR FastAPI OR Backend",
+    "query": "Frontend OR Fullstack OR Системный администратор",
     "experience": "between1And3",
     "schedule": "remote",
     "only_with_salary": false,
@@ -22,10 +26,46 @@
     "stop_words": ["стажер", "intern", "1C", "1С", "преподаватель", "junior", "lead", "руководитель"],
     "company_blacklist": []
   },
+  "resumes": [
+    {
+      "id": "frontend",
+      "title": "Frontend Developer",
+      "hh_resume_title": "Frontend разработчик (React / TypeScript)",
+      "search_queries": ["Frontend React", "Frontend TypeScript"],
+      "target_roles": ["frontend", "фронтенд", "react", "vue"],
+      "keywords": ["react", "typescript", "javascript", "next.js", "redux", "html", "css", "vite"],
+      "negative_keywords": ["1c", "php", "bitrix", "битрикс", "только backend", "java", "c#"],
+      "min_score": 2.0,
+      "cover_letter_template": "Здравствуйте! Заинтересовала позиция {title} в {company}. Имею практический опыт коммерческой Frontend-разработки на React, TypeScript и современном стеке. Буду рад обсудить задачи на интервью."
+    },
+    {
+      "id": "fullstack",
+      "title": "Fullstack Developer",
+      "hh_resume_title": "Fullstack разработчик",
+      "search_queries": ["Fullstack разработчик", "Full-stack developer"],
+      "target_roles": ["fullstack", "full-stack", "фуллстек", "фулстек"],
+      "keywords": ["react", "typescript", "node.js", "python", "fastapi", "postgresql", "docker", "rest api"],
+      "negative_keywords": ["1c", "php", "wordpress", "tilda"],
+      "min_score": 2.0,
+      "cover_letter_template": "Здравствуйте! Откликаюсь на вакансию {title} в {company}. Работаю как с фронтендом (React/TypeScript), так и с бэкендом и БД (Node.js/Python, PostgreSQL, Docker). Готов подключиться к задачам проекта."
+    },
+    {
+      "id": "support_admin",
+      "title": "Системный администратор / Инженер поддержки",
+      "hh_resume_title": "Системный администратор / Инженер техподдержки",
+      "search_queries": ["Системный администратор", "Инженер технической поддержки"],
+      "target_roles": ["системный администратор", "сисадмин", "инженер поддержки", "технической поддержки", "helpdesk", "devops"],
+      "keywords": ["linux", "nginx", "docker", "bash", "сети", "vpn", "sql", "мониторинг", "поддержка пользователей", "jira"],
+      "negative_keywords": ["1c", "продажи", "холодные звонки", "колл-центр"],
+      "min_score": 2.0,
+      "cover_letter_template": "Здравствуйте! Заинтересовала вакансия {title} в {company}. Имею опыт администрирования Linux-серверов, сетей, Docker и решения сложных инцидентов L2/L3. Готов детально обсудить опыт на собеседовании."
+    }
+  ],
   "safety": {
-    "max_daily_applies": 50,
-    "delay_min_seconds": 15,
-    "delay_max_seconds": 35,
+    "max_daily_applies": 25,
+    "max_duration_minutes": 15,
+    "delay_min_seconds": 12,
+    "delay_max_seconds": 25,
     "skip_tests": true
   },
   "cover_letter": {
